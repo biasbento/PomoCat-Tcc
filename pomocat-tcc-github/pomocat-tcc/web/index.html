@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>pomoCat | Conexao Bluetooth</title>
+</head>
+<body>
+  <h1>pomoCat — Conexao Bluetooth</h1>
+  <p>Ao final do ciclo, conecte ao ESP32-S3 para receber os quatro valores configurados.</p>
+  <button id="connectButton" type="button">Conectar ao PomoCat</button>
+  <button id="disconnectButton" type="button" disabled>Desconectar</button>
+  <p id="status" role="status">Desconectado.</p>
+  <h2>Configuracoes recebidas</h2>
+  <ul>
+    <li>Tempo de estudo: <strong id="studyMinutes">—</strong></li>
+    <li>Pausa curta: <strong id="shortBreakMinutes">—</strong></li>
+    <li>Pausa longa: <strong id="longBreakMinutes">—</strong></li>
+    <li>Repeticoes: <strong id="repetitions">—</strong></li>
+  </ul>
+  <h2>JSON recebido</h2>
+  <pre id="rawData">Aguardando dados...</pre>
+  <script src="app.js"></script>
+</body>
+</html>
